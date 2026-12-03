@@ -32,7 +32,7 @@ if choice == "1":
                     if number < 0:
                         print("Please enter a whole number greater than or equal to 0.")
                     else:
-                        traditional += number
+                        #traditional += number
 
 
 
